@@ -128,6 +128,21 @@ Más casos: [11 · Problemas frecuentes](11-Problemas-frecuentes).
 
 ---
 
+## 9. Casos de uso (§8.3 del contrato)
+
+Diagrama de casos de uso del minijuego (CU-11 a CU-14), con **Jugador** y **Motor de juego** como
+actores.
+
+![Casos de uso del minijuego: CU-11 a CU-14, actores Jugador y Motor de juego](img/cu_unity.png)
+
+- **CU-11**: elegir dificultad e iniciar o reiniciar la partida.
+- **CU-12**: leer el texto cifrado e introducir la respuesta.
+- **CU-13**: validar la respuesta con la normalización del §10.5 (mayúsculas, tildes y signos).
+- **CU-14**: el motor avanza al enemigo y detecta el trigger de la puerta, que resta vida y puede
+  terminar en derrota.
+
+---
+
 ## Siguiente paso
 
 - [10 · Verificación y demo](10-Verificacion-y-demo)

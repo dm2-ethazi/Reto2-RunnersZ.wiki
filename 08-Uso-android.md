@@ -148,6 +148,22 @@ Tomadas en el emulador con la API respondiendo. Sirven de referencia visual de c
 
 ---
 
+## 10. Casos de uso (§8.2 del contrato)
+
+Diagrama de casos de uso de la app con el rol **Auror** desplegado (CU-07 a CU-10).
+
+![Casos de uso de la app Android: CU-07 a CU-10, actor Auror](img/cu_android.png)
+
+- **CU-07**: abrir o recibir un `.txt` o un `.png` cifrado desde el almacenamiento o desde otra app
+  (`Abrir con` / `Compartir`).
+- **CU-08**: descifrar la imagen mágica pidiendo la clave y mostrarla al recibir la integridad
+  verificada.
+- **CU-09**: descifrar la orden de batalla indicando el desplazamiento de César.
+- **CU-10**: clave, desplazamiento, archivo, token o red no válidos se avisan con toast o Snackbar sin
+  cerrar la app.
+
+---
+
 ## Siguiente paso
 
 - Minijuego Unity: [09 · Uso de Unity](09-Uso-unity)

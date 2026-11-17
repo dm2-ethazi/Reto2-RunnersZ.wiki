@@ -207,6 +207,24 @@ Así se ejecutan las pruebas (cargan el FXML real) en un servidor. La aplicació
 
 ---
 
+## 11. Casos de uso (§8.1 del contrato)
+
+Diagrama de casos de uso del cliente de escritorio (CU-01 a CU-06). Las flechas discontinuas son
+relaciones `include` (el caso siempre necesita al otro) y `extend` (solo en ciertas condiciones, como
+un error).
+
+![Casos de uso del cliente de escritorio: CU-01 a CU-06, actor Usuario](img/cu_escritorio.png)
+
+- **CU-01 · CU-02 · CU-03**: elegir origen y destino, cifrar a `.enc` sin tocar el original y
+  recuperar el fichero idéntico byte a byte.
+- **CU-04**: cifrar o descifrar mensajes de Vigenère contra la API.
+- **CU-05**: la verificación SHA-256 va incluida en el cifrado y en el descifrado; sin ella el cliente
+  no publica el resultado.
+- **CU-06**: cualquier fallo (0 B, token, red) amplía la operación con un aviso claro y el original
+  intacto.
+
+---
+
 ## Siguiente paso
 
 - [08 · Uso de Android](08-Uso-android)
