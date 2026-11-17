@@ -215,13 +215,7 @@ un error).
 
 ![Casos de uso del cliente de escritorio: CU-01 a CU-06, actor Usuario](img/cu_escritorio.png)
 
-- **CU-01 · CU-02 · CU-03**: elegir origen y destino, cifrar a `.enc` sin tocar el original y
-  recuperar el fichero idéntico byte a byte.
-- **CU-04**: cifrar o descifrar mensajes de Vigenère contra la API.
-- **CU-05**: la verificación SHA-256 va incluida en el cifrado y en el descifrado; sin ella el cliente
-  no publica el resultado.
-- **CU-06**: cualquier fallo (0 B, token, red) amplía la operación con un aviso claro y el original
-  intacto.
+
 
 ---
 
